@@ -1,2 +1,2 @@
 # PCA-Steel-Plate-Fault-Prediction
-Steel Plate Fault Prediction usinf Machine Learning and Principal Component Analysis
+Steel Plate Fault Prediction using Machine Learning and Principal Component Analysis
